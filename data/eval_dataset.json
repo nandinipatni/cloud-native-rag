@@ -1,0 +1,11 @@
+[
+  {
+    "question": "Replace this with a question answered by your sample PDF",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "question": "Replace this with a question not answered by your sample PDF",
+    "answerable": false
+  }
+]
